@@ -7,39 +7,29 @@
   </head>
   <body>
     <p>Rock Paper Scissors</p>
-    <button
-      onclick="
+    <button onclick="
       playGame('rock');
-    "
-    >
-      Rock
-    </button>
+    ">Rock</button>
 
-    <button
-      onclick="
+    <button onclick="
       playGame('paper');
-    "
-    >
-      Paper
-    </button>
+    ">Paper</button>
 
-    <button
-      onclick="
+    <button onclick="
       playGame('scissors');
-    "
-    >
-      Scissors
-    </button>
+    ">Scissors</button>
 
-    <button
-      onclick="
+    <p class="js-result"></p>
+    <p class="js-moves"></p>
+    <p class="js-score"></p>
+
+    <button onclick="
       score.wins = 0;
       score.losses = 0;
       score.ties = 0;
       localStorage.removeItem('score');
-    "
-    >
-      Reset Score
+      updateScoreElement();
+    ">Reset Score</button>
       <script src="index.js"></script>
     </button>
   </body>

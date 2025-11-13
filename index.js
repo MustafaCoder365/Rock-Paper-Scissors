@@ -4,6 +4,8 @@ let score = JSON.parse(localStorage.getItem('score')) || {
   ties: 0,
 };
 
+updateScoreElement();
+
 /*
       if (!score) {
         score = {
@@ -55,8 +57,19 @@ function playGame(playerMove) {
 
   localStorage.setItem('score', JSON.stringify(score));
 
-  alert(`You picked ${playerMove}. Computer picked ${computerMove}. ${result}
-Wins: ${score.wins}, Losses: ${score.losses}, Ties: ${score.ties}`);
+  updateScoreElement();
+
+  document.querySelector('.js-result').innerHTML = result;
+
+  document.querySelector(
+    '.js-moves'
+  ).innerHTML = `You ${playerMove} - ${computerMove} Computer`;
+}
+
+function updateScoreElement() {
+  document.querySelector(
+    '.js-score'
+  ).innerHTML = `Wins: ${score.wins}, Losses: ${score.losses}, Ties: ${score.ties}`;
 }
 
 function pickComputerMove() {
