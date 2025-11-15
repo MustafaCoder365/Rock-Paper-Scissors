@@ -17,6 +17,7 @@ A reset button is included to clear the score anytime.
 ## Live Demo
 
 You can play the game here (GitHub Pages):
+https://mustafacoder365.github.io/Rock-Paper-Scissors/
 
 ## How to Run Locally
 
